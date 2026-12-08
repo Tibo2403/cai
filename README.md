@@ -1,5 +1,7 @@
 # Cybersecurity AI (`CAI`)
 
+This repository is Tibo2403’s fork of [aliasrobotics/cai](https://github.com/aliasrobotics/cai). The project documentation below is maintained upstream.
+
 <div align="center">
   <p>
     <a align="center" href="" target="https://github.com/aliasrobotics/CAI">
